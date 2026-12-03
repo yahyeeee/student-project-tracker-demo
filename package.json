@@ -1,0 +1,24 @@
+{
+  "name": "student-project-tracker",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "node --watch --env-file-if-exists=.env server/local.js",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/local.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^6.22.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "vite": "^7.3.8"
+  },
+  "private": true
+}

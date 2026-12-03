@@ -1,0 +1,27 @@
+/* Supplied visual theme. Bootstrap handles the responsive layout. */
+:root { --ink: #173d39; --paper: #f6f7f2; }
+body { background: var(--paper); color: var(--ink); font-family: system-ui, sans-serif; }
+h1, h2, h3, .navbar-brand { letter-spacing: -.035em; }
+.navbar { background: #fffefa; }
+.navbar-brand { color: var(--ink); font-weight: 750; }
+.nav-link { color: #52655e; }
+.nav-link.active { color: #164e49 !important; font-weight: 700; }
+.hero { background: #e4f0e8; border: 1px solid #d3e5d8; }
+.eyebrow { font-size: .72rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
+.card { border-color: #e0e6dd; background: #fffefa; }
+.shadow-sm { box-shadow: 0 4px 18px #193e3708 !important; }
+.icon { width: 22px; height: 22px; vertical-align: middle; }
+.icon-box { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 13px; background: #e7f0e9; }
+.icon-box.warm { background: #fbefd8; }
+.btn-primary { --bs-btn-bg: #164e49; --bs-btn-border-color: #164e49; --bs-btn-hover-bg: #0e3733; --bs-btn-hover-border-color: #0e3733; --bs-btn-active-bg: #0e3733; --bs-btn-active-border-color: #0e3733; --bs-btn-disabled-bg: #164e49; --bs-btn-disabled-border-color: #164e49; }
+.btn-outline-primary { --bs-btn-color: #164e49; --bs-btn-border-color: #a4bdb2; --bs-btn-hover-bg: #164e49; --bs-btn-hover-border-color: #164e49; --bs-btn-active-bg: #164e49; }
+.form-control, .form-select { border-color: #cbd7cd; background-color: #fffefa; }
+.form-control:focus, .form-select:focus { border-color: #4a8070; box-shadow: 0 0 0 .2rem #164e491c; }
+.table { --bs-table-bg: #fffefa; --bs-table-color: #173d39; --bs-table-striped-bg: #f6f8f3; --bs-table-border-color: #e3e9df; }
+.table th { font-size: .7rem; color: #56655d; text-transform: uppercase; letter-spacing: .07em; }
+.table td, .table th { padding: 1rem; }
+.table caption { color: #627167; font-size: .8rem; }
+.project-name { min-width: 190px; }
+.text-body-secondary { color: #596a61 !important; }
+.alert-light { --bs-alert-bg: #f1f4ed; --bs-alert-border-color: #dce4d7; --bs-alert-color: #526256; }
+footer { color: #607168; }
